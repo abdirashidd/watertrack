@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WATERTRACK Dashboard</title>
+
+<meta name="theme-color" content="#0B6E4F">
+
+<style>
+
+html, body{
+margin:0;
+padding:0;
+height:100%;
+width:100%;
+font-family:Arial, sans-serif;
+overflow:hidden;
+background:#ffffff;
+}
+
+.app{
+height:100%;
+width:100%;
+position:relative;
+}
+
+iframe{
+width:100%;
+height:100%;
+border:none;
+}
+
+.splash{
+position:absolute;
+top:0;
+left:0;
+right:0;
+bottom:0;
+background:linear-gradient(135deg,#0B6E4F,#1FA67A);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+z-index:10;
+animation:fadeout 0.6s ease forwards;
+animation-delay:2s;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+letter-spacing:2px;
+margin-bottom:10px;
+}
+
+.subtitle{
+opacity:0.9;
+margin-bottom:20px;
+}
+
+.loader{
+width:40px;
+height:40px;
+border:4px solid rgba(255,255,255,0.3);
+border-top:4px solid white;
+border-radius:50%;
+animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+to{transform:rotate(360deg);}
+}
+
+@keyframes fadeout{
+to{
+opacity:0;
+visibility:hidden;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="splash">
+<div class="logo">WATERTRACK</div>
+<div class="subtitle">Suv boshqaruv tizimi yuklanmoqda...</div>
+<div class="loader"></div>
+</div>
+
+<iframe src="https://polish-jelly-60138486.figma.site"></iframe>
+
+</div>
+
+</body>
+</html>
